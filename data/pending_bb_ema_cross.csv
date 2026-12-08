@@ -1,11 +1,9 @@
 Symbol,Industry,IsBanking,AddedDate
 SHYAMMETL,Steel,False,2026-10-05
-APARINDS,Electrical Equipment & Parts,False,2026-10-15
 FINCABLES,Electrical Equipment & Parts,False,2026-10-16
 REDINGTON,Information Technology Services,False,2026-10-21
 KPIL,Engineering & Construction,False,2026-10-21
-WELCORP,Steel,False,2026-10-23
 CHENNPETRO,Oil & Gas Refining & Marketing,False,2026-12-01
 KARURVYSYA,Banks - Regional,True,2026-12-03
 CHOLAFIN,Credit Services,True,2026-12-04
-ADANIPOWER,Utilities - Independent Power Producers,False,2026-12-04
+NUVAMA,Asset Management,True,2026-12-08
