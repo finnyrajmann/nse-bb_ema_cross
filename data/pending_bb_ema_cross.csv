@@ -1,5 +1,4 @@
 Symbol,Industry,IsBanking,AddedDate
-REDINGTON,Information Technology Services,False,2026-10-21
 CHOLAFIN,Credit Services,True,2026-12-04
 NUVAMA,Asset Management,True,2026-12-08
 UNIONBANK,Banks - Regional,True,2026-12-14
@@ -17,3 +16,4 @@ HAL,Aerospace & Defense,False,2026-12-30
 APARINDS,Electrical Equipment & Parts,False,2026-12-30
 ZENTEC,Aerospace & Defense,False,2026-12-30
 SAREGAMA,Entertainment,False,2026-12-30
+SHYAMMETL,Steel,False,2027-01-01
